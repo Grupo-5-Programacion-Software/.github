@@ -11,9 +11,10 @@ Repositorio de documentación del proyecto **Gestión de Categorías y Productos
 | [.github](https://github.com/Grupo-5-Programacion-Software/.github) | Documentación general del proyecto |
 
 ## 👥 Integrantes
-
-*Yoinel Martinez - Lider*
+*Julian Jaimes - *
+*Yoinel Martinez - *
+*Selena Gomez - *
 
 ## 📄 Licencia
 
-Proyecto académico - ADSO SENA
+Proyecto académico -  SENA
