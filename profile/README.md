@@ -1,4 +1,4 @@
-# Grupo 5 - Programación de Software
+# Grupo 5 - Programación de Software 3315656
 
 Repositorio de documentación del proyecto **Gestión de Categorías y Productos**.
 
@@ -13,7 +13,7 @@ Repositorio de documentación del proyecto **Gestión de Categorías y Productos
 ## 👥 Integrantes
 *Julian Jaimes - *
 *Yoinel Martinez - *
-*Selena Gomez - *
+*Selena Molina - *
 
 ## 📄 Licencia
 
